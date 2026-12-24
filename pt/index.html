@@ -197,11 +197,13 @@
           <article class="service-card service-card--wide group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-400">
             <div class="service-card--wide__layout">
               <div class="relative service-card__media--wide overflow-hidden">
-                <img src="../assets/nueva.png" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" alt="Documentário e livro fotográfico da sua cabanha ou rancho">
-                <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">07</span>
+                <picture class="block w-full h-full">
+                  <source media="(min-width: 768px)" srcset="../assets/bookDesktop.png">
+                  <img src="../assets/bookMobile.png" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" alt="Documentário e livro fotográfico da sua cabanha ou rancho">
+                </picture>
               </div>
               <div class="flex flex-col justify-center p-5 md:p-6">
-                <h3 class="display text-2xl md:text-3xl">DOCUMENTÁRIO + LIVRO DA SUA CABANHA OU RANCHO</h3>
+                <h3 class="display text-2xl md:text-3xl">DOCUMENTÁRIO + LIVRO DA SUA CABANHA</h3>
                 <p class="mt-3 text-sm text-white/50 leading-6">Contamos a sua história em um documentário e, a partir da mesma filmagem, criamos um livro fotográfico exclusivo. Cada texto inclui um código QR que abre o vídeo: lê-se no papel e assiste-se no celular.</p>
                 <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
                   <li>Documentário</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Livro fotográfico</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Códigos QR</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Brinde institucional</li>
