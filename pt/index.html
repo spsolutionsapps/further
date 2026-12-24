@@ -4,23 +4,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google" content="notranslate" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
   <meta name="description" content="GAUCHO FILMS — Filmes que valem a jornada. Estúdio internacional de cinema e storytelling." />
   <title>GAUCHO FILMS — Filmes que valem a jornada.</title>
-  <link rel="canonical" href="./" />
-  <link rel="alternate" hreflang="es" href="../es/" />
-  <link rel="alternate" hreflang="en" href="../en/" />
-  <link rel="alternate" hreflang="pt" href="../pt/" />
-  <link rel="alternate" hreflang="x-default" href="../es/" />
-  <link rel="stylesheet" href="../css/main.css?v=68" />
+  <link rel="icon" type="image/png" href="../assets/logo-chico.png" />
+  <link rel="canonical" href="https://gauchofilms.studio/pt/" />
+  <link rel="alternate" hreflang="es" href="https://gauchofilms.studio/es/" />
+  <link rel="alternate" hreflang="en" href="https://gauchofilms.studio/en/" />
+  <link rel="alternate" hreflang="pt" href="https://gauchofilms.studio/pt/" />
+  <link rel="alternate" hreflang="x-default" href="https://gauchofilms.studio/es/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GAUCHO FILMS" />
+  <meta property="og:title" content="GAUCHO FILMS — Filmes que valem a jornada." />
+  <meta property="og:description" content="GAUCHO FILMS — Filmes que valem a jornada. Estúdio internacional de cinema e storytelling." />
+  <meta property="og:url" content="https://gauchofilms.studio/pt/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://gauchofilms.studio/assets/originales.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GAUCHO FILMS — Filmes que valem a jornada." />
+  <meta name="twitter:description" content="GAUCHO FILMS — Filmes que valem a jornada. Estúdio internacional de cinema e storytelling." />
+  <meta name="twitter:image" content="https://gauchofilms.studio/assets/originales.webp" />
+  <link rel="stylesheet" href="../css/main.css?v=71" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body class="grain">
-  <div id="cursorGlow" class="cursor-glow hidden md:block"></div>
 
   <header class="fixed top-0 inset-x-0 z-50 transition-all duration-500" id="siteHeader">
     <div class="mx-auto max-w-[1400px] px-5 md:px-8 lg:px-12">
@@ -34,7 +42,7 @@
         <a href="#top" class="header-logo-link order-first md:order-2" aria-label="Início GAUCHO FILMS"><span class="header-logo-text">GAUCHO FILMS</span><img src="../assets/logo-chico.png" alt="GAUCHO FILMS" class="header-logo"></a>
         <div class="header-nav-right order-2 md:order-3">
           <a href="#work" class="underline decoration-transparent hover:decoration-gold/80 underline-offset-[6px] hover:text-white transition hidden md:inline">Trabalho</a>
-          <a href="#about" class="underline decoration-transparent hover:decoration-gold/80 underline-offset-[6px] hover:text-white transition hidden md:inline">Equipe</a>
+          <a href="#about" class="underline decoration-transparent hover:decoration-gold/80 underline-offset-[6px] hover:text-white transition hidden md:inline">Sobre</a>
           <a href="#contact" class="underline decoration-transparent hover:decoration-gold/80 underline-offset-[6px] hover:text-white transition hidden md:inline">Contato</a>
           <div class="lang-flags hidden md:flex">
             <a href="../es/" data-lang="es" class="lang-flag" aria-label="Español"><img src="../assets/flags/ar.svg" alt=""></a>
@@ -49,7 +57,7 @@
     </div>
     <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 bg-black/85 backdrop-blur-xl">
       <div class="px-5 py-5 flex flex-col gap-4 text-[10px] uppercase tracking-[.22em] text-white/65">
-        <a href="#services">Serviços</a><a href="#why">Impacto</a><a href="#originals">Originais</a><a href="#clients">Clientes</a><a href="#work">Trabalho</a><a href="#about">Equipe</a><a href="#contact">Contato</a>
+        <a href="#services">Serviços</a><a href="#why">Impacto</a><a href="#originals">Originais</a><a href="#clients">Clientes</a><a href="#work">Trabalho</a><a href="#about">Sobre</a><a href="#contact">Contato</a>
         <div class="pt-2 mt-1 border-t border-white/10 flex items-center gap-3">
           <a href="../es/" data-lang="es" class="lang-flag" aria-label="Español"><img src="../assets/flags/ar.svg" alt=""></a>
           <a href="../en/" data-lang="en" class="lang-flag" aria-label="English"><img src="../assets/flags/us.svg" alt=""></a>
@@ -77,6 +85,7 @@
           <source src="../video.mp4" type="video/mp4">
         </video>
       </div>
+      <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;">GAUCHO FILMS — Filmes que valem a jornada</h1>
       <div class="hero-logo-wrap reveal delay-100">
         <img src="../assets/logoPortu.webp" alt="GAUCHO FILMS — Filmes que valem a jornada" class="hero-logo">
       </div>
@@ -99,38 +108,10 @@
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal">
             <div class="relative aspect-[16/10] overflow-hidden">
-              <video src="../assets/MARCAS.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" autoplay muted loop playsinline preload="metadata" aria-label="Marcas"></video>
+              <video src="../assets/cabanas.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" muted loop playsinline preload="none" aria-label="Cabanhas"></video>
               <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
               <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">01</span>
-              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">MARCAS</h3></div>
-            </div>
-            <div class="p-5 md:p-6">
-              <p class="text-sm text-white/50 leading-6">Histórias visuais que posicionam marcas, apresentam produtos e criam conexão com seu público.</p>
-              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
-                <li>Filmes de marca</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Campanhas</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Produtos</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Conteúdo para redes sociais</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-80">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <video src="../assets/hospi.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" autoplay muted loop playsinline preload="metadata" aria-label="Hospitalidade & Destinos"></video>
-              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
-              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">02</span>
-              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">HOSPITALIDADE & DESTINOS</h3></div>
-            </div>
-            <div class="p-5 md:p-6">
-              <p class="text-sm text-white/50 leading-6">Mostramos lugares e experiências de uma forma que desperta o desejo de conhecê-los e vivê-los.</p>
-              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
-                <li>Filmes de destino</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Experiências</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Campanhas</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Conteúdo para redes sociais</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-160">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <video src="../assets/cabanas.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" autoplay muted loop playsinline preload="metadata" aria-label="Cabanhas e universo equestre"></video>
-              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
-              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">03</span>
-              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">CABANHAS & UNIVERSO EQUESTRE</h3></div>
+              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">CABANHAS</h3></div>
             </div>
             <div class="p-5 md:p-6">
               <p class="text-sm text-white/50 leading-6">Contamos a identidade, a trajetória e o trabalho por trás de cabanhas, haras, criatórios e organizações equestres.</p>
@@ -139,41 +120,11 @@
               </ul>
             </div>
           </article>
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-240">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <video src="../assets/real.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" autoplay muted loop playsinline preload="metadata" aria-label="Mercado Imobiliário"></video>
-              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
-              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">04</span>
-              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">MERCADO IMOBILIÁRIO</h3></div>
-            </div>
-            <div class="p-5 md:p-6">
-              <p class="text-sm text-white/50 leading-6">Apresentamos propriedades, fazendas e empreendimentos destacando aquilo que os torna únicos.</p>
-              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
-                <li>Filmes cinematográficos</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Fotografia</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Imagens aéreas</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Conteúdo comercial</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-320">
-            <div class="relative aspect-[16/10] overflow-hidden">
-              <img src="../assets/5.jpg" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" alt="Instituições & Associações">
-              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
-              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">05</span>
-              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">INSTITUIÇÕES & ASSOCIAÇÕES</h3></div>
-            </div>
-            <div class="p-5 md:p-6">
-              <p class="text-sm text-white/50 leading-6">Comunicamos o propósito, as atividades e o impacto de instituições e organizações.</p>
-              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
-                <li>Filmes institucionais</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Patrimônio</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Eventos</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Comunicação</li>
-              </ul>
-            </div>
-          </article>
-          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-400">
+          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-80">
             <div class="relative aspect-[16/10] overflow-hidden">
               <img src="../assets/aa.webp" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" alt="Foto e vídeo para catálogo">
               <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
-              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">06</span>
+              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">02</span>
               <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">FOTO E VÍDEO PARA CATÁLOGO</h3></div>
             </div>
             <div class="p-5 md:p-6">
@@ -183,13 +134,88 @@
               </ul>
             </div>
           </article>
+          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-160">
+            <div class="relative aspect-[16/10] overflow-hidden">
+              <video src="../assets/real.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" muted loop playsinline preload="none" aria-label="Campos e produção rural"></video>
+              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
+              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">03</span>
+              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">CAMPOS E PRODUÇÃO RURAL</h3></div>
+            </div>
+            <div class="p-5 md:p-6">
+              <p class="text-sm text-white/50 leading-6">Retratamos o valor, a identidade e o potencial de campos, estâncias e estabelecimentos agropecuários. Criamos conteúdos audiovisuais que potencializam seu posicionamento, comunicação e comercialização.</p>
+              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
+                <li>Filmes cinematográficos</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Fotografia</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Imagens aéreas</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Conteúdo comercial</li>
+              </ul>
+            </div>
+          </article>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-240">
+            <div class="relative aspect-[16/10] overflow-hidden">
+              <img src="../assets/5.jpg" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" alt="Cobertura de eventos e leilões">
+              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
+              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">04</span>
+              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">COBERTURA DE EVENTOS & LEILÕES</h3></div>
+            </div>
+            <div class="p-5 md:p-6">
+              <p class="text-sm text-white/50 leading-6">Capturamos a essência de cada evento, gerando conteúdo audiovisual de alto impacto para potencializar sua divulgação e alcance.</p>
+              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
+                <li>Eventos</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Leilões</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Fotografia</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Vídeo</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Drone</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Conteúdo para redes sociais</li>
+              </ul>
+            </div>
+          </article>
+          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-320">
+            <div class="relative aspect-[16/10] overflow-hidden">
+              <video src="../assets/hospi.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" muted loop playsinline preload="none" aria-label="Turismo e destinos"></video>
+              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
+              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">05</span>
+              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">TURISMO & DESTINOS</h3></div>
+            </div>
+            <div class="p-5 md:p-6">
+              <p class="text-sm text-white/50 leading-6">Mostramos lugares e experiências de uma forma que desperta o desejo de conhecê-los e vivê-los.</p>
+              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
+                <li>Filmes de destino</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Experiências</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Campanhas</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Conteúdo para redes sociais</li>
+              </ul>
+            </div>
+          </article>
+          <article class="service-card group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-400">
+            <div class="relative aspect-[16/10] overflow-hidden">
+              <video src="../assets/MARCAS.mp4" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" muted loop playsinline preload="none" aria-label="Marcas"></video>
+              <div class="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"></div>
+              <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">06</span>
+              <div class="absolute inset-x-4 bottom-4"><h3 class="display text-2xl md:text-3xl">MARCAS</h3></div>
+            </div>
+            <div class="p-5 md:p-6">
+              <p class="text-sm text-white/50 leading-6">Histórias visuais que posicionam marcas, apresentam produtos e criam conexão com seu público.</p>
+              <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
+                <li>Filmes de marca</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Campanhas</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Produtos</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Conteúdo para redes sociais</li>
+              </ul>
+            </div>
+          </article>
+          </div>
+          <div class="grid grid-cols-1 gap-4">
+          <article class="service-card service-card--wide group relative rounded-xl overflow-hidden border border-white/5 bg-black/20 reveal delay-400">
+            <div class="service-card--wide__layout">
+              <div class="relative service-card__media--wide overflow-hidden">
+                <img src="../assets/nueva.png" class="w-full h-full object-cover transition duration-[1.2s] group-hover:scale-105" alt="Documentário e livro fotográfico da sua cabanha ou rancho">
+                <span class="absolute top-4 left-4 text-[9px] uppercase tracking-[.25em] text-gold">07</span>
+              </div>
+              <div class="flex flex-col justify-center p-5 md:p-6">
+                <h3 class="display text-2xl md:text-3xl">DOCUMENTÁRIO + LIVRO DA SUA CABANHA OU RANCHO</h3>
+                <p class="mt-3 text-sm text-white/50 leading-6">Contamos a sua história em um documentário e, a partir da mesma filmagem, criamos um livro fotográfico exclusivo. Cada texto inclui um código QR que abre o vídeo: lê-se no papel e assiste-se no celular.</p>
+                <ul class="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[9px] uppercase tracking-[.18em] text-white/40">
+                  <li>Documentário</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Livro fotográfico</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Códigos QR</li><li class="w-1 h-1 rounded-full bg-gold"></li><li>Brinde institucional</li>
+                </ul>
+              </div>
+            </div>
+          </article>
           </div>
         </div>
       </div>
     </section>
 
     <section class="impact-section" id="why">
-      <video autoplay muted loop playsinline class="impact-section__bg" aria-hidden="true">
+      <video muted loop playsinline preload="none" class="impact-section__bg" aria-hidden="true">
         <source src="../assets/impacto.mp4" type="video/mp4">
       </video>
       <div class="impact-section__overlay" aria-hidden="true"></div>
@@ -291,7 +317,7 @@
 
         <div class="originals-section__grid mt-12 md:mt-16 lg:mt-20 reveal">
           <a href="https://www.theheritageguardian.com/" target="_blank" rel="noopener" class="originals-card group">
-            <video src="../assets/originalsVideo.mp4" class="originals-card__img" autoplay muted loop playsinline preload="metadata" aria-label="The Heritage Guardian"></video>
+            <video src="../assets/originalsVideo.mp4" class="originals-card__img" muted loop playsinline preload="none" aria-label="The Heritage Guardian"></video>
             <div class="originals-card__overlay">
               <p class="originals-card__label">Série original</p>
               <img src="../assets/thg.png" class="originals-card__title-logo" alt="The Heritage Guardian">
@@ -300,7 +326,7 @@
             </div>
           </a>
           <a href="https://horseshuman.com/" target="_blank" rel="noopener" class="originals-card group delay-80">
-            <video src="../assets/originalsHorses.mp4" class="originals-card__img" autoplay muted loop playsinline preload="metadata" aria-label="Horses & Humans"></video>
+            <video src="../assets/originalsHorses.mp4" class="originals-card__img" muted loop playsinline preload="none" aria-label="Horses & Humans"></video>
             <div class="originals-card__overlay">
               <p class="originals-card__label">Documentário original</p>
               <img src="../assets/hh2.png" class="originals-card__title-logo" style="width:140px" alt="Horses & Humans">
@@ -418,8 +444,6 @@
       </div>
     </section>
 
-    <!-- ABOUT -->
-    
     <section class="work-section py-20 sm:py-24 md:py-28 scroll-mt-28" id="work">
       <div class="mx-auto max-w-[1400px] px-[18px] sm:px-8 md:px-10 lg:px-12">
         <div class="mx-auto max-w-6xl mb-10 md:mb-12">
@@ -443,7 +467,7 @@
             <div class="overlay absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none z-[15]"></div>
             <div class="work-card-meta absolute inset-x-4 bottom-4 flex items-end justify-between gap-4 z-20 pointer-events-none">
               <div>
-                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Landscapes 4K</div>
+                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Paisagens 4K</div>
                 <h3 class="display text-2xl md:text-3xl">Argentina 4K</h3>
               </div>
               <span class="w-7 h-7 rounded-full bg-white text-black grid place-items-center text-sm" aria-hidden="true">▶</span>
@@ -466,7 +490,7 @@
             <div class="overlay absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none z-[15]"></div>
             <div class="work-card-meta absolute inset-x-4 bottom-4 flex items-end justify-between gap-4 z-20 pointer-events-none">
               <div>
-                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Official Trailer</div>
+                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Trailer oficial</div>
                 <h3 class="display text-2xl md:text-3xl">Horses & Humans</h3>
               </div>
               <span class="w-7 h-7 rounded-full bg-white text-black grid place-items-center text-sm" aria-hidden="true">▶</span>
@@ -489,7 +513,7 @@
             <div class="overlay absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none z-[15]"></div>
             <div class="work-card-meta absolute inset-x-4 bottom-4 flex items-end justify-between gap-4 z-20 pointer-events-none">
               <div>
-                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Official Teaser</div>
+                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Teaser oficial</div>
                 <h3 class="display text-2xl md:text-3xl">Horses & Humans Azerbaijan</h3>
               </div>
               <span class="w-7 h-7 rounded-full bg-white text-black grid place-items-center text-sm" aria-hidden="true">▶</span>
@@ -512,7 +536,7 @@
             <div class="overlay absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none z-[15]"></div>
             <div class="work-card-meta absolute inset-x-4 bottom-4 flex items-end justify-between gap-4 z-20 pointer-events-none">
               <div>
-                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Documentary Series</div>
+                <div class="text-[8px] uppercase tracking-[.28em] text-gold mb-2">Série documental</div>
                 <h3 class="display text-2xl md:text-3xl">Horses & Humans</h3>
               </div>
               <span class="w-7 h-7 rounded-full bg-white text-black grid place-items-center text-sm" aria-hidden="true">▶</span>
@@ -568,9 +592,6 @@
               <a href="https://www.instagram.com/florturrin/" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
               </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-              </a>
               <span class="text-[9px] uppercase tracking-[.2em]">@florturrin</span>
             </div>
           </div>
@@ -586,9 +607,6 @@
             <div class="team-card-social">
               <a href="https://www.instagram.com/santiagowalsh" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-              </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
               </a>
               <span class="text-[9px] uppercase tracking-[.2em]">@santiagowalsh</span>
             </div>
@@ -606,9 +624,6 @@
               <a href="https://www.instagram.com/franciscopaz" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
               </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-              </a>
               <span class="text-[9px] uppercase tracking-[.2em]">@franciscopaz</span>
             </div>
           </div>
@@ -624,9 +639,6 @@
             <div class="team-card-social">
               <a href="https://www.instagram.com/Brava.grow" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-              </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
               </a>
               <span class="text-[9px] uppercase tracking-[.2em]">@Brava.grow</span>
             </div>
@@ -644,9 +656,6 @@
               <a href="https://www.instagram.com/juanafernandezcappi" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
               </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-              </a>
               <span class="text-[9px] uppercase tracking-[.2em]">@juanafernandezcappi</span>
             </div>
           </div>
@@ -663,9 +672,6 @@
               <a href="https://www.instagram.com/novillorosita/" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
               </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-              </a>
               <span class="text-[9px] uppercase tracking-[.2em]">@novillorosita</span>
             </div>
           </div>
@@ -678,14 +684,6 @@
             <div class="text-[9px] uppercase tracking-[.25em] text-gold mb-3">Desenvolvimento Comercial &amp; Parcerias Estratégicas</div>
             <h3 class="display text-xl sm:text-2xl">MARTINA SARTORI</h3>
             <p class="mt-3 text-sm text-white/50 leading-6">Impulsiona o crescimento comercial da Gaucho Films, identificando novas oportunidades de negócio, desenvolvendo relações com clientes e gerando parcerias estratégicas que conectam as nossas produções a novos mercados.</p>
-            <div class="team-card-social">
-              <a href="#" target="_blank" rel="noopener" aria-label="Instagram" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-              </a>
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 hover:border-white/50 hover:text-white transition">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.55V9h3.57zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-              </a>
-            </div>
           </div>
         </div>
 
@@ -742,6 +740,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-  <script src="../src/js/main.js?v=15"></script>
+  <script src="../src/js/main.js?v=16"></script>
 </body>
 </html>

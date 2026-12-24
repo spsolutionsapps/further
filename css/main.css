@@ -3825,3 +3825,40 @@ body {
     gap: 2rem;
   }
 }
+
+/* Service card titles: 2px smaller so they fit inside the cards */
+.services-section .service-card h3 {
+  font-size: 22px !important;
+}
+@media (min-width: 768px) {
+  .services-section .service-card h3 {
+    font-size: 28px !important;
+  }
+}
+
+/* 7th card: full width, image left / text right on desktop */
+.services-section .service-card--wide__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .services-section .service-card--wide__layout {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.services-section .service-card--wide h3 {
+  color: #1b1b1b !important;
+}
+.services-section .service-card__media--wide {
+  aspect-ratio: 4 / 3;
+}
+@media (min-width: 640px) {
+  .services-section .service-card__media--wide {
+    aspect-ratio: 16 / 9;
+  }
+}
+@media (min-width: 768px) {
+  .services-section .service-card__media--wide {
+    aspect-ratio: auto;
+  }
+}

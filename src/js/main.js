@@ -69,6 +69,32 @@ const observer = new IntersectionObserver(
 );
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
+// Videos below the fold: load and play only while in the viewport
+(function initLazyVideos() {
+  const videos = Array.from(document.querySelectorAll('video')).filter(
+    (v) => v.id !== 'heroVideo'
+  );
+  if (!videos.length || !('IntersectionObserver' in window)) return;
+
+  const videoObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        const video = entry.target;
+        if (entry.isIntersecting) {
+          if (video.preload === 'none') video.preload = 'metadata';
+          const playing = video.play();
+          if (playing && playing.catch) playing.catch(() => {});
+        } else {
+          video.pause();
+        }
+      });
+    },
+    { threshold: 0.25 }
+  );
+
+  videos.forEach((video) => videoObserver.observe(video));
+})();
+
 // Map stats — count up from zero when the section enters the viewport
 (function initMapStats() {
   const statsBlock = document.querySelector('.map-stats');
@@ -144,19 +170,6 @@ if (scrollTopBtn && pageFooter) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
-
-/*
-// Cursor glow
-const glow = document.getElementById('cursorGlow');
-addEventListener(
-  'pointermove',
-  (e) => {
-    glow.style.left = e.clientX + 'px';
-    glow.style.top = e.clientY + 'px';
-  },
-  { passive: true }
-);
-*/
 
 // Infinite carousel loop — duplicate items exactly for seamless -50% animation
 function initInfiniteLoopRow(row) {
